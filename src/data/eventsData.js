@@ -5,6 +5,8 @@ import CloudStudyJam from "../assets/images/events/cloud.webp";
 import Hacktoberfest from "../assets/images/events/hacktoberfest.webp";
 import GeminiHackDay from "../assets/images/events/hackday.webp";
 import Github from "../assets/images/events/github.webp";
+import IDC from "../assets/images/events/IDC.webp";
+import Gemma from "../assets/images/events/Gemma.webp";
 
 const allEvents = [
   {
@@ -50,6 +52,24 @@ const allEvents = [
     description: "Ready to dive into tech collaboration and version control? Join us for a high-energy session split into two parts: **GitHub 101** - Learn the essentials of version control, create your first repository, make commits, and understand branches and Pull Requests. **Study Jams Success Party** - Celebrate our Google Cloud Study Jam finishers with badge distribution, networking, and refreshments. Perfect for kickstarting your tech skills and celebrating with the community!",
     date: "2025-11-01",
     link: "https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-and-ceramic-technology-kolkata-india-presents-github-profile-setup-and-achievements/",
+  },
+  {
+    id: 6,
+    image: IDC,
+    title: "Community Setup - IDC Kolkata x GDGoC GCECT",
+    description:
+      "IDC Kolkata and GDG GCECT proudly come together to host the **Opening Ceremony of the IDC Kolkata Chapter** on 15th November at the GCECT campus. This landmark collaboration brings an exciting blend of innovation, technology, and community spirit.\n\nJoin us for:\n\n- **Inaugural Session** – Official launch of the IDC Kolkata Chapter with insights into its vision and opportunities.\n- **Speaker Sessions** – Industry experts sharing real-world knowledge, career guidance, and the latest tech trends.\n- **Data Science Conference** – Focused exploration into data science practices, challenges, and industry applications.\n- **Hands-on Activities & Demos** – Practical experience with modern tools, workflows, and problem-solving.\n\n📍 Venue: GCECT Campus — Auditorium, Government College of Engineering and Ceramic Technology\n⏰ Time: 11:30 AM – 4:00 PM",
+    date: "2025-11-15",
+    link: "https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-and-ceramic-technology-kolkata-india-presents-community-setup-idc-kolkata-x-gdgo-c-gcect/",
+  },
+  {
+    id: 7,
+    image: Gemma,
+    title: "Gemma for Bharat: A Kaggle Hackathon",
+    description:
+      "**Gemma for Bharat** is an open AI hackathon hosted by GDG on Campus JIS University, co-hosted by GDG on Campus GCECT, GDG on Campus NIT, GDG on Campus GNIT, and GDG on Campus UEM, with ML Kolkata as our judging partner.\n\nBring a real problem. Build a real solution. You have **9 days** to build with Gemma, Google DeepMind's family of open-weight models.\n\n**Project Tracks:**\n- Scripture and Philosophy Engine\n- Indian Language and Script Bridge\n- Indian Sign Language and Accessibility Vision\n- Bharat Data-to-Insight Pipeline\n\n**Timeline:**\n- Build Period: Jul 4 – Jul 13\n- Submission Deadline: Jul 13, 10:00 AM IST\n- Live Finals: Jul 14, 6:00 PM IST\n\n**Prizes:** GDG Swags, certificates, books, stickers for top teams.",
+    date: "2026-07-14",
+    link: "https://www.kaggle.com/competitions/gemma-for-bharat-gd-go-c-jis-university-2026",
   },
 ];
 
