@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from "react";
-import { Card, Row, Col } from "react-bootstrap";
 import { getUpcomingEvents } from "../../data/eventsData";
 import "./EventCountdown.css";
 
