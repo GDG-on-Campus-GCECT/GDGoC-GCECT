@@ -43,30 +43,35 @@ const FloatingTool = ({ tool, onRelease, onInteraction, onArrival }) => {
     offset.current = { x: e.clientX - rect.left, y: e.clientY - rect.top };
   };
 
-  const handleMouseMove = (e) => {
-    if (isDragging) {
-      setPosition({
-        x: e.clientX - offset.current.x,
-        y: e.clientY - offset.current.y,
-      });
-    }
-  };
-
-  const handleMouseUp = () => {
-    setIsDragging(false);
-    onRelease(tool.id, position.x, position.y);
-  };
+  const positionRef = useRef(position);
+  useEffect(() => {
+    positionRef.current = position;
+  }, [position]);
 
   useEffect(() => {
-    if (isDragging) {
-      document.addEventListener("mousemove", handleMouseMove);
-      document.addEventListener("mouseup", handleMouseUp);
-    }
+    if (!isDragging) return;
+
+    const handleMouseMove = (e) => {
+      const newPos = {
+        x: e.clientX - offset.current.x,
+        y: e.clientY - offset.current.y,
+      };
+      positionRef.current = newPos;
+      setPosition(newPos);
+    };
+
+    const handleMouseUp = () => {
+      setIsDragging(false);
+      onRelease(tool.id, positionRef.current.x, positionRef.current.y);
+    };
+
+    document.addEventListener("mousemove", handleMouseMove);
+    document.addEventListener("mouseup", handleMouseUp);
     return () => {
       document.removeEventListener("mousemove", handleMouseMove);
       document.removeEventListener("mouseup", handleMouseUp);
     };
-  }, [isDragging]);
+  }, [isDragging, onRelease, tool.id]);
 
   const getTransform = () => {
     if (isDragging) return `translate(${position.x}px, ${position.y}px)`;

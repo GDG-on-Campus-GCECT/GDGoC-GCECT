@@ -167,9 +167,10 @@ function ToolManager() {
       spawnTool();
     }, 2000); // Try to spawn every 2 seconds
 
+    const timeouts = lifetimeTimeouts.current;
     return () => {
       clearInterval(spawnInterval);
-      Object.values(lifetimeTimeouts.current).forEach(clearTimeout);
+      Object.values(timeouts).forEach(clearTimeout);
     };
   }, [spawnTool]);
 

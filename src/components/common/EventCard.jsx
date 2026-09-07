@@ -13,7 +13,7 @@ const EventCard = ({ image, title, description, date, link = "#" }) => {
           {title}
         </Card.Title>
         <Card.Text className="text-muted small mb-2">{date}</Card.Text>
-        <Card.Text className="flex-grow-1 markdown-content">
+        <Card.Text as="div" className="flex-grow-1 markdown-content">
           <ReactMarkdown>{description}</ReactMarkdown>
         </Card.Text>
         {/* 👇 This Button is now an <a> tag that opens in a new tab */}
